@@ -1,0 +1,47 @@
+cycle:
+  week_label: "2026-W15"
+  owner: codex
+  active_character: hero-001
+  guardrails:
+    - do_not_change_character_core_face
+    - do_not_weaken_public_safe_boundary
+    - do_not_run_more_than_two_parallel_hypotheses
+
+hypotheses:
+  - id: H-001
+    status: active
+    surface: x_main
+    template_family: daily-tease
+    question: "伏し目 close-up は mid-shot より saves と profile visits を増やすか"
+    change_unit: template_family
+    changed_variables:
+      - shot_distance
+      - eye_direction
+    success_metrics:
+      - saves_per_1k_views
+      - profile_visits_per_1k_views
+    stop_if:
+      - duplicate_risk_increases
+      - realism_score_drops
+    files_to_update_if_win:
+      - ops/caption-playbook.md
+      - prompts/x-main/daily-tease.md
+
+  - id: H-002
+    status: active
+    surface: x_alt
+    template_family: workplace-afterhours
+    question: "やや柔らかい CTA は direct click を維持したまま replies を増やすか"
+    change_unit: caption_pattern
+    changed_variables:
+      - cta_phrase
+    success_metrics:
+      - link_click_rate
+      - replies_per_1k_views
+    stop_if:
+      - click_rate_drops
+      - caption_similarity_exceeds_limit
+    files_to_update_if_win:
+      - ops/caption-playbook.md
+      - prompts/x-alt/workplace-afterhours.md
+      - routing/route-map.csv

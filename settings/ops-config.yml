@@ -1,0 +1,132 @@
+project:
+  name: ai-beauty
+  active_character: hero-001
+  active_week_label: "2026-W15"
+  active_weekly_review_file: learnings/weekly-review-2026-W15.md
+  default_timezone: Asia/Tokyo
+  default_language: ja
+  default_market: jp
+
+surface_policy:
+  x_main: public_safe
+  x_alt: public_safe
+  fanvue: paid_only
+  hard_block_if_minor_coded: true
+  hard_block_if_real_person_too_close: true
+
+generation:
+  primary_engine: comfyui
+  exploratory_ui: forge
+  default_batch_size: 16
+  max_daily_batches: 3
+  max_variations_per_family: 32
+  quality_floor: 4
+  required_metadata:
+    - character_id
+    - template_id
+    - workflow_id
+    - seed
+    - sampler
+    - steps
+    - cfg
+    - model
+    - lora_set
+
+duplication:
+  image_phash_threshold: 8
+  caption_similarity_max: 0.82
+  cross_account_duplicate_posting: false
+  require_visual_and_copy_delta_between_main_and_alt: true
+
+review:
+  require_three_stage_gate: true
+  reject_if:
+    - face_break
+    - finger_break
+    - dangerous_age_coding
+    - high_real_person_similarity
+    - severe_background_break
+  asset_score_floor:
+    x_main: 4
+    x_alt: 4
+    fanvue: 4
+
+posting:
+  x_main_per_day: 3
+  x_alt_per_day: 2
+  fanvue_per_day: 1
+  metrics_capture_windows_hours:
+    - 0.17
+    - 1
+    - 24
+  enforce_route_id: true
+  require_caption_review: true
+
+queue:
+  live_ssot: sqlite
+  live_db: queues/live-queue.sqlite3
+  staging_files:
+    x: queues/x-posts.jsonl
+    fanvue: queues/fanvue-packages.jsonl
+  sync_command: python scripts/queue_ops.py sync-jsonl-to-db --kind both
+
+x_integration:
+  primary_mode: direct_api
+  agent_mode: xmcp
+  docs_mode: docs_mcp
+  allow_auto_post: true
+  allow_auto_reply: false
+  allow_auto_dm: false
+  allow_auto_like: false
+  allow_auto_follow: false
+  require_automated_label_for_fully_automated_accounts: true
+  analytics_mode: hybrid
+  save_external_x_content_minimally: true
+
+fanvue_integration:
+  primary_mode: package_first
+  api_access_status: waiting_list
+  allow_half_automatic_publish: true
+  require_manual_publish_fallback: true
+  first_class_assets:
+    - intro_video
+    - welcome_message
+    - ptv_offer
+    - renewal_offer
+
+video:
+  primary_mode: ffmpeg_slideshow
+  aspect_ratio: "9:16"
+  fps: 30
+  max_duration_seconds: 18
+  text_overlay_policy: minimal
+
+experiments:
+  max_parallel_hypotheses: 2
+  max_variables_changed_per_iteration: 2
+  allowed_change_units:
+    - template_family
+    - caption_pattern
+    - route_pattern
+    - posting_time_window
+  protected_units:
+    - character_core_face
+    - age_coding
+    - public_safe_boundary
+
+analysis:
+  north_star: x_package_paid_conversion_and_renewal
+  hard_attribution_enabled: true
+  soft_attribution_enabled: true
+  required_dimensions:
+    - character
+    - account
+    - template
+    - shot_type
+    - outfit
+    - location
+    - time_slot
+    - caption_type
+    - cta_type
+    - route_id
+    - asset_surface

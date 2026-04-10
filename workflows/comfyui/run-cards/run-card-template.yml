@@ -1,0 +1,30 @@
+run_card:
+  run_id: ""
+  character_id: hero-001
+  prompt_family: ""
+  workflow_id: ""
+  hypothesis_id: ""
+  goal: ""
+  fixed_variables:
+    model_slot: ""
+    lora_stack: []
+    location: ""
+    wardrobe_anchor: ""
+  changed_variables:
+    - ""
+  batch_plan:
+    batch_size: 0
+    max_variations: 0
+  metadata_requirements:
+    - character_id
+    - template_id
+    - workflow_id
+    - seed
+    - sampler
+    - steps
+    - cfg
+    - model
+    - lora_set
+  review_expectation:
+    target_surface: public_safe
+    minimum_score: 4

@@ -1,0 +1,65 @@
+workflow:
+  workflow_id: x-alt-tease-v1
+  engine: comfyui
+  intended_surface: x_alt
+  workflow_json_source: external/workflows/comfyui/x-alt-tease.json
+  aspect_ratio: "9:16"
+  resolution:
+    width: 832
+    height: 1472
+  model_stack:
+    checkpoint_slot: realism-alt
+    vae_slot: vae-main
+    lora_slots:
+      - character-core
+      - realism-detail
+      - subtle-fabric-tension
+  sampling:
+    sampler: dpmpp_2m_sde
+    scheduler: karras
+    steps: 34
+    cfg: 6.5
+    seed_mode: randomized_per_asset
+  prompting:
+    positive_blocks:
+      - character_canon
+      - scenario_tension
+      - camera_language
+      - realism_quality
+    negative_blocks:
+      - anatomy_breaks
+      - age_risk
+      - celebrity_similarity
+      - explicit_public_risk
+  variation_policy:
+    max_batch_size: 12
+    change_one_major_variable_only: true
+    approved_axes:
+      - framing_distance
+      - eye_direction
+      - tension_point
+  quality_gates:
+    minimum_review_floor: 4
+    hard_block_if:
+      - dangerous_age_coding
+      - high_real_person_similarity
+      - explicit_nudity
+  metadata_export:
+    required_fields:
+      - character_id
+      - template_id
+      - workflow_id
+      - seed
+      - sampler
+      - steps
+      - cfg
+      - model
+      - lora_set
+    optional_fields:
+      - prompt_family
+      - shot_type
+      - scenario
+      - tension_point
+notes:
+  - Keep the same woman and world as x_main while making the hook more obvious.
+  - Do not use this preset to compensate for weak captions with unsafe framing.

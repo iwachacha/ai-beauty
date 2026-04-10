@@ -1,0 +1,66 @@
+workflow:
+  workflow_id: fanvue-continuation-v1
+  engine: comfyui
+  intended_surface: fanvue
+  workflow_json_source: external/workflows/comfyui/fanvue-continuation.json
+  aspect_ratio: "9:16"
+  resolution:
+    width: 896
+    height: 1536
+  model_stack:
+    checkpoint_slot: realism-premium
+    vae_slot: vae-main
+    lora_slots:
+      - character-core
+      - realism-detail
+      - premium-skin-texture
+  sampling:
+    sampler: dpmpp_2m_sde
+    scheduler: karras
+    steps: 36
+    cfg: 6.5
+    seed_mode: controlled_sequence
+  prompting:
+    positive_blocks:
+      - character_canon
+      - continuity_to_teaser
+      - sequence_progression
+      - realism_quality
+    negative_blocks:
+      - anatomy_breaks
+      - age_risk
+      - celebrity_similarity
+      - identity_drift
+  variation_policy:
+    max_batch_size: 8
+    change_one_major_variable_only: true
+    approved_axes:
+      - framing_distance
+      - action_beat
+      - sequence_position
+  quality_gates:
+    minimum_review_floor: 4
+    hard_block_if:
+      - dangerous_age_coding
+      - high_real_person_similarity
+      - identity_drift
+  metadata_export:
+    required_fields:
+      - character_id
+      - template_id
+      - workflow_id
+      - seed
+      - sampler
+      - steps
+      - cfg
+      - model
+      - lora_set
+    optional_fields:
+      - prompt_family
+      - sequence_position
+      - source_teaser_package_id
+      - outfit
+      - location
+notes:
+  - Use this preset to create coherent continuation sets, not disconnected premium singles.
+  - Keep the first generated image adjacent to the teaser mood.

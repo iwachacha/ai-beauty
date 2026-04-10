@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Local queue/runtime state
+queues/*.sqlite3
+queues/*.sqlite3-*
+*.db
+*.db-*
+
+# Generated or temporary assets
+tmp/
+outputs/
+generated/
+assets/generated/
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,7 @@
+route_id,surface,goal,link_strategy,primary_cta,secondary_cta,notes
+soft-profile-01,x_main,profile_visit,profile_link,続きはプロフィールから,,main用の軽い誘導
+soft-profile-02,x_main,bookmark_then_visit,profile_link,気になったらのぞいてみて,,日常系に使う
+tease-direct-01,x_alt,click,campaign_shortlink,今日はこっちに置いておくね,,alt用の強め導線
+tease-direct-02,x_alt,click,campaign_shortlink,after-hours の続きはこっち,,scenario連動
+fanvue-welcome-01,fanvue,onboarding,internal,はじめましての導線,,welcome message 用
+fanvue-renewal-01,fanvue,renewal,internal,次も待っていたくなる続き,,renewal incentive 用

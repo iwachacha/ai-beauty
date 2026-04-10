@@ -1,0 +1,64 @@
+workflow:
+  workflow_id: x-main-public-safe-v1
+  engine: comfyui
+  intended_surface: x_main
+  workflow_json_source: external/workflows/comfyui/x-main-public-safe.json
+  aspect_ratio: "9:16"
+  resolution:
+    width: 832
+    height: 1472
+  model_stack:
+    checkpoint_slot: realism-main
+    vae_slot: vae-main
+    lora_slots:
+      - character-core
+      - realism-detail
+  sampling:
+    sampler: dpmpp_2m_sde
+    scheduler: karras
+    steps: 32
+    cfg: 6.0
+    seed_mode: randomized_per_asset
+  prompting:
+    positive_blocks:
+      - character_canon
+      - scene_family
+      - camera_language
+      - realism_quality
+    negative_blocks:
+      - anatomy_breaks
+      - age_risk
+      - celebrity_similarity
+      - explicit_public_risk
+  variation_policy:
+    max_batch_size: 16
+    change_one_major_variable_only: true
+    approved_axes:
+      - shot_type
+      - pose_anchor
+      - location_anchor
+  quality_gates:
+    minimum_review_floor: 4
+    hard_block_if:
+      - dangerous_age_coding
+      - high_real_person_similarity
+      - explicit_nudity
+  metadata_export:
+    required_fields:
+      - character_id
+      - template_id
+      - workflow_id
+      - seed
+      - sampler
+      - steps
+      - cfg
+      - model
+      - lora_set
+    optional_fields:
+      - prompt_family
+      - shot_type
+      - outfit
+      - location
+notes:
+  - Keep natural light and believable skin texture as the aesthetic anchor.
+  - Use this preset when the image itself should do most of the attention work.

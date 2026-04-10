@@ -1,0 +1,82 @@
+agent:
+  default_mode: orchestrator
+  required_companion_docs:
+    - ai-beauty-ops-design-v1.md
+    - ai-beauty-codex-control-plane.md
+    - research/tenaigen-visual-quality-codec-2026-04-10.md
+  primary_skill_order:
+    - ai-beauty-orchestrator
+    - ai-beauty-safety-guard
+    - ai-beauty-character-bible
+    - ai-beauty-prompt-lab
+    - ai-beauty-comfyui-runner
+    - ai-beauty-review-gate
+    - ai-beauty-x-packager
+    - ai-beauty-fanvue-packager
+    - ai-beauty-analytics-loop
+    - ai-beauty-experiment-manager
+
+mandatory_checks:
+  - safety_guard
+  - duplicate_check
+  - surface_classification
+  - account_role_check
+  - route_id_check
+
+update_targets:
+  - character
+  - prompt_template
+  - workflow_preset
+  - caption_playbook
+
+forbidden_actions:
+  - auto_reply
+  - auto_dm
+  - auto_like
+  - auto_follow
+  - cross_account_duplicate_post
+  - character_canon_drift_without_explicit_update
+
+read_order:
+  generate:
+    - settings/ops-config.yml
+    - characters/<active_character>/character.yml
+    - ops/posting-rules.md
+    - research/tenaigen-visual-quality-codec-2026-04-10.md
+  review:
+    - settings/ops-config.yml
+    - characters/<active_character>/character.yml
+    - ops/review-policy.md
+    - research/tenaigen-visual-quality-codec-2026-04-10.md
+  package:
+    - settings/ops-config.yml
+    - ops/posting-rules.md
+    - ops/caption-playbook.md
+    - routing/route-map.csv
+  analyze:
+    - settings/ops-config.yml
+    - experiments/active-hypotheses.yml
+    - <active_weekly_review_file>
+
+review:
+  require_rubric: true
+  require_reject_reason: true
+  require_surface_label: true
+  require_duplicate_risk_score: true
+
+analysis:
+  require_hypothesis_id: true
+  require_confidence_field: true
+  require_single_change_target: true
+  max_recommendations_per_cycle: 3
+
+xmcp:
+  use_for:
+    - interactive_search
+    - user_lookup
+    - final_manual_publish
+    - quick_post_validation
+  do_not_use_for:
+    - unattended_batch_scheduler
+    - webhook_replacement
+    - persistent_worker_state

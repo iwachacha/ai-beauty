@@ -1,0 +1,13 @@
+presets:
+  - workflow_id: x-main-public-safe-v1
+    path: workflows/comfyui/presets/x-main-public-safe.yml
+    surface: x_main
+    purpose: discovery-safe photoreal main feed generation
+  - workflow_id: x-alt-tease-v1
+    path: workflows/comfyui/presets/x-alt-tease.yml
+    surface: x_alt
+    purpose: sharper public-safe teaser generation
+  - workflow_id: fanvue-continuation-v1
+    path: workflows/comfyui/presets/fanvue-continuation.yml
+    surface: fanvue
+    purpose: continuation set generation for paid packaging

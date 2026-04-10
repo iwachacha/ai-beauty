@@ -1,0 +1,7 @@
+route_id,surface,goal,link_strategy,primary_cta,secondary_cta,template_hint,notes
+soft-profile-01,x_main,profile_visit,profile_link,続きはプロフィールから,,daily-tease,Use when the image already carries the hook.
+soft-profile-02,x_main,bookmark_then_visit,profile_link,気になったら保存しておいて,,home-casual,Use when the scene is softer and lower pressure.
+tease-direct-01,x_alt,click,campaign_shortlink,今日はこっちに置いておくね,,workplace-afterhours,Use when the alt post needs a sharper turn.
+tease-direct-02,x_alt,click,campaign_shortlink,after-hoursの続きはこっち,,closer-implied,Use when the frame already hints at a next scene.
+fanvue-welcome-01,fanvue,onboarding,internal,はじめましての続き,welcome_message,continuation-set,Default onboarding route.
+fanvue-renewal-01,fanvue,renewal,internal,次も待っててくれたらうれしい,renewal_offer,continuation-set,Soft retention route for warm follow-through.
