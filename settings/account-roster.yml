@@ -1,0 +1,115 @@
+portfolio:
+  mode: multi_account_one_character_per_account
+  active_cluster: airi-jp-core
+  rules:
+    - one_character_per_account
+    - each character owns one x_main, one x_alt, and one fanvue surface cluster
+    - do_not_cross_post_near_duplicates_between_clusters
+    - do_not_share_face_assets_across_live_clusters_without_explicit_review
+    - incubate_new_cluster_only_after_canon_prompts_and_continuity_assets_are_ready
+
+  clusters:
+    - cluster_id: airi-jp-core
+      status: active
+      character_id: hero-001
+      market: jp
+      language: ja
+      positioning: Tokyo after-hours lifestyle beauty with soft proximity and body-care glow
+      generation_bias:
+        - warm practical office light
+        - soft apartment vanity textures
+        - glasses and body-care props
+      differentiation_guardrails:
+        - keep the tone warmer and more familiar than the other clusters
+        - favor office-after-hours and home wind-down instead of lounge glamour
+        - let glasses and body milk carry the hook before stronger tease modules
+      launch_readiness:
+        canon_ready: true
+        prompt_ready: true
+        continuity_assets_ready: true
+        run_card_examples_ready: true
+      surfaces:
+        x_main: airi-jp-main
+        x_alt: airi-jp-alt
+        fanvue: airi-jp-fanvue
+      route_profile:
+        x_main:
+          - soft-profile-01
+          - choice-soft-01
+          - airi-glasses-01
+        x_alt:
+          - tease-direct-01
+          - airi-afterhours-01
+          - tease-profession-01
+        fanvue:
+          - fanvue-welcome-01
+          - fanvue-renewal-01
+
+    - cluster_id: minseo-kr-core
+      status: incubating
+      character_id: hero-002
+      market: kr_jp
+      language: ja
+      positioning: Seoul night-chic gallery beauty with polished low-light intimacy
+      generation_bias:
+        - amber hotel-lounge light
+        - polished booth or window-side framing
+        - exhibition pass and luxury planner props
+      differentiation_guardrails:
+        - keep the voice cooler and more composed than hero-001
+        - do not let nightlife cues drift into hostess or solicitation coding
+        - prefer gallery, lounge, and skyline settings over homey clutter
+      launch_readiness:
+        canon_ready: true
+        prompt_ready: true
+        continuity_assets_ready: true
+        run_card_examples_ready: true
+      surfaces:
+        x_main: minseo-kr-main
+        x_alt: minseo-kr-alt
+        fanvue: minseo-kr-fanvue
+      route_profile:
+        x_main:
+          - soft-profile-01
+          - minseo-gallery-01
+        x_alt:
+          - tease-night-01
+          - minseo-afterglow-01
+          - tease-profession-01
+        fanvue:
+          - fanvue-welcome-01
+          - fanvue-renewal-01
+
+    - cluster_id: linxue-cn-core
+      status: incubating
+      character_id: hero-003
+      market: zh_jp
+      language: ja
+      positioning: Shanghai editorial soft-power beauty with showroom and riverside night cues
+      generation_bias:
+        - window light plus neon-night contrast
+        - showroom props and fabric texture
+        - quiet editorial body-care realism
+      differentiation_guardrails:
+        - keep the voice more poised and editorial than the other clusters
+        - use texture and city light before stronger direct hooks
+        - avoid turning the character into generic influencer glamour
+      launch_readiness:
+        canon_ready: true
+        prompt_ready: true
+        continuity_assets_ready: true
+        run_card_examples_ready: true
+      surfaces:
+        x_main: linxue-cn-main
+        x_alt: linxue-cn-alt
+        fanvue: linxue-cn-fanvue
+      route_profile:
+        x_main:
+          - soft-profile-02
+          - linxue-showroom-01
+        x_alt:
+          - tease-night-01
+          - linxue-riverside-01
+        fanvue:
+          - fanvue-welcome-01
+          - fanvue-renewal-01

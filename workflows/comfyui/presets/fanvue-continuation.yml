@@ -23,8 +23,10 @@ workflow:
   prompting:
     positive_blocks:
       - character_canon
+      - character_cluster_context
       - continuity_to_teaser
       - sequence_progression
+      - surface_boundary
       - realism_quality
     negative_blocks:
       - anatomy_breaks
@@ -38,6 +40,8 @@ workflow:
       - framing_distance
       - action_beat
       - sequence_position
+      - continuation_module
+      - texture_anchor
   quality_gates:
     minimum_review_floor: 4
     hard_block_if:
@@ -57,10 +61,20 @@ workflow:
       - lora_set
     optional_fields:
       - prompt_family
+      - cluster_id
       - sequence_position
       - source_teaser_package_id
       - outfit
       - location
+      - location_anchor
+      - wardrobe_group
+      - story_beat
+      - continuation_module
+      - texture_anchor
+      - continuity_source
+      - camera_bias
+      - ethnicity_profile
 notes:
   - Use this preset to create coherent continuation sets, not disconnected premium singles.
   - Keep the first generated image adjacent to the teaser mood.
+  - Preserve `same face / same outfit / same mood` across the whole sequence.

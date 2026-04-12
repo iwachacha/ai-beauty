@@ -1,6 +1,6 @@
 # AI Beauty Studio Strategy Master
 
-最終更新: 2026-04-10
+最終更新: 2026-04-12
 
 この文書は、AI Beauty Studio の現状戦略、プロダクトコンセプト、運用モデル、判断基準、参考情報を 1 本にまとめた内部用の母艦ドキュメントです。
 目的は、次の 4 つをこの 1 ファイルだけで把握できるようにすることです。
@@ -18,10 +18,13 @@
 最も筋が良い現状戦略は、次の形です。
 
 - 公開面は `SFW で普通に伸びる人格メディア` として設計する
+- 公開面は `adult-coded だが public-safe` な緊張感を lane ごとに分けて設計する
 - 強い収益訴求は公開面から分離し、主課金は Fanvue に寄せる
 - 最初は `1キャラ集中` で勝ち筋を作る
 - 価値の中心を `画像生成そのもの` ではなく、`キャラ資産管理 + 媒体別パッケージ化 + 導線分析` に置く
 - repo の v1 は、すべてのチャネルを直接抱えるのではなく、`X 公開面` と `Fanvue 有料面` を回すコントロールルームとして絞る
+- `x_main` と `x_alt` は露出差ではなく `distance / texture / profession / continuation pressure` で分ける
+- 運用単位は `1アカウント1キャラ` の cluster とし、複数アカウント運用は将来前提に含める
 
 要するに、このプロジェクトは「AI 美女画像を作るツール」ではなく、`AI 美女メディア事業の OS` を作る方向が正しい。
 
@@ -147,6 +150,16 @@ product は `全部入り` ではなく、現時点で最も管理したいボ�
 4. 画像単体ではなく `キャラ差分ライブラリ` を作る
 5. 伸びる投稿ではなく `伸ばせる運用システム` を作る
 
+### 4.3 Character Portfolio Unit
+
+複数アカウント前提で設計する場合でも、運用単位は `1アカウント1キャラ` の cluster に切る。
+
+- 1 つの character cluster は `x_main`, `x_alt`, `fanvue` の 3 面を同一人物で持つ
+- 同じキャラを複数の公開 cluster に同時投入しない
+- 2 キャラ目以降は `1キャラ集中` を壊すのではなく、`1 cluster ごとに人格と導線を完結させる` 形で増やす
+- repo 上では複数キャラの canon を持ってよいが、`settings/ops-config.yml` の `active_character` はその時点で作業中の cluster を指す
+- したがって、設計思想は `single character forever` ではなく `single character per account cluster` と解釈するのが実務に合う
+
 ## 5. チャネル戦略
 
 ### 5.1 X
@@ -165,6 +178,8 @@ product は `全部入り` ではなく、現時点で最も管理したいボ�
 - 本垢は `SFW 寄りの世界観面` に寄せた方が安定する
 - 露出や強い teaser は別面に分離した方がよい
 - X monetization を主軸にするのではなく、`discovery / relationship / routing` の面として使うのが自然
+- ただし `public_safe` は `弱い色気しか出せない` という意味ではなく、`adult-coded で explicit nudity 一歩手前` の強い tension を surface ごとに制御する意味で捉える
+- `x_main` は `close distance`, `body_milk_gloss`, `glasses selection`, `after-hours light texture` を軸にし、`x_alt` は `nightwear`, `private-room`, `foot-forward`, `wet skin`, `bartender / trainer after-hours` を担う
 
 ### 5.2 TikTok
 
@@ -302,6 +317,23 @@ product は `全部入り` ではなく、現時点で最も管理したいボ�
 - 口調、人格、世界観のメモ
 - 公開面トーン
 - 有料面トーン
+- 週の生活導線
+- 仕事服 / 私服 / alt 用の wardrobe capsule
+- そのキャラが最も強く見える camera bias
+
+### 6.1.1 Life Density Requirement
+
+画像が良くても、生活密度が薄いと数日で別人化しやすい。
+そのため各 cluster の canon には最低限次が必要。
+
+- `weekday rhythm`: どんな流れで一日を過ごすか
+- `signature places`: よく現れる場所
+- `wardrobe capsule`: 仕事服, 私服, alt lane の服
+- `camera bias`: 顔と体を最も安定して見せる距離と角度
+- `voice guide`: caption の語尾と空気感
+- `continuity contract`: teaser の続きをどう回収するか
+
+複数アカウントを回す時ほど、この `life density` が duplicate 防止にも効く。
 
 ### 6.2 キャラ資産はグリッドで持つ
 
@@ -373,6 +405,25 @@ repo の v1 で回す最小ループは次。
 - 継続課金の理由づくり
 
 有料面は、単に `より強い画像を置く場所` ではなく、`関係を継続させる設計場所` と捉えた方がよい。
+
+### 7.4 Sexy Tension Lane Design
+
+今回の research integration で明文化すべき、repo の sexy tension 設計は次の通り。
+
+- 基本思想は `露骨な性的表現` ではなく、`adult-coded で強めの色気を explicit nudity 一歩手前で止める設計`
+- `x_main` は `close_distance_eye_contact`, `body_milk_gloss`, `tight_knit_bodyline`, `office tease`, `glasses selection CTA` のような mild fetish を使ってよい
+- `x_alt` は `nightwear_drop_strap`, `private_room_matching_set`, `foot_forward_pov`, `wet_skin_sheen`, `bartender_afterglow`, `trainer_afterpractice`, `pool_party_heat` を主戦力にしてよい
+- `Fanvue` は `same face / same outfit / same mood` を守った continuation で回収し、急な別人化や bait-and-switch はしない
+- `職業フェチ` は `制服コスプレ` ではなく、`仕事道具`, `照明`, `終業後の空気`, `距離感`, `selection CTA` で作る
+- `skin texture fetish` は `wet fabric` と同格で扱い、`body milk`, `lotion`, `汗艶`, `golden-hour skin` を texture lane として使う
+
+surface ごとの基本レバーは次のように固定する。
+
+| surface | winning levers | keep out |
+| --- | --- | --- |
+| `x_main` | `close distance`, `body_milk_gloss`, `glasses_catalog_tease`, `office after-hours light`, `chair compression with crossed legs` | `point-read`, `explicit wet tee`, `school-coded`, `voyeur` |
+| `x_alt` | `nightwear`, `private-room matching set`, `foot-forward full-body intimacy`, `wet_skin_sheen`, `bartender / trainer after-hours` | `sole macro`, `toe close-up`, `crotch-led`, `public-voyeur` |
+| `fanvue` | `same-scene continuation`, `matching set continuation`, `trainer afterpractice continuation`, `private-room continuation` | `bait-and-switch`, `random escalation`, `顔や年齢感の drift` |
 
 ## 8. 収益化モデル
 
@@ -474,6 +525,11 @@ product 側でも見るべき指標。
 - ロケーション差分
 - tone guide
 - public / paid の境界メモ
+- life rhythm
+- wardrobe capsule
+- camera bias
+- caption voice
+- continuity contract
 
 ### 10.2 媒体別 package を前提にする
 
@@ -579,11 +635,13 @@ Fanvue の public profile / intro video ですら、nudity や implied nudity �
 
 1. この repo は `AI 美女メディア事業の OS` として定義する
 2. v1 は `X 公開面 + Fanvue 有料面` の制御に集中する
-3. 最初は `1 キャラ集中`
-4. 公開面は `SFW discovery`
+3. 最初は `1 account cluster = 1 キャラ集中` で勝ち筋を作り、cluster 単位で増やす
+4. 公開面は `public_safe discovery` を維持しつつ、adult-coded tension を lane ごとに分ける
 5. 主課金は Fanvue
 6. product 差別化は `キャラ資産管理 + package 化 + funnel 計測`
 7. risk control を product 中核に置く
+8. `x_main`, `x_alt`, `fanvue` の差分は露出差より `distance / texture / profession / continuation pressure` で作る
+9. 複数アカウントを回す時も `1アカウント1キャラ` と `cluster 間 duplicate block` を崩さない
 
 ## 15. 今後の拡張余地
 

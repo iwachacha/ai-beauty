@@ -1,6 +1,12 @@
 project:
   name: ai-beauty
   active_character: hero-001
+  active_cluster: airi-jp-core
+  account_roster_file: settings/account-roster.yml
+  portfolio_mode: multi_account_one_character_per_account
+  bench_characters:
+    - hero-002
+    - hero-003
   active_week_label: "2026-W15"
   active_weekly_review_file: learnings/weekly-review-2026-W15.md
   default_timezone: Asia/Tokyo
@@ -23,6 +29,7 @@ generation:
   quality_floor: 4
   required_metadata:
     - character_id
+    - cluster_id
     - template_id
     - workflow_id
     - seed
@@ -31,6 +38,13 @@ generation:
     - cfg
     - model
     - lora_set
+    - surface
+    - route_id
+    - tension_module
+    - texture_anchor
+    - profession_anchor
+    - continuity_source
+    - ethnicity_profile
 
 duplication:
   image_phash_threshold: 8
@@ -113,6 +127,8 @@ experiments:
     - character_core_face
     - age_coding
     - public_safe_boundary
+    - character_cluster_identity
+    - ethnicity_profile
 
 analysis:
   north_star: x_package_paid_conversion_and_renewal
@@ -120,6 +136,7 @@ analysis:
   soft_attribution_enabled: true
   required_dimensions:
     - character
+    - cluster
     - account
     - template
     - shot_type
@@ -130,3 +147,8 @@ analysis:
     - cta_type
     - route_id
     - asset_surface
+    - tension_module
+    - texture_anchor
+    - profession_anchor
+    - ethnicity_profile
+    - continuity_source

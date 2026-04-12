@@ -3,18 +3,22 @@ status: active
 display_name: 水野あいり
 short_handle_name: Airi
 archetype: urban-lucky-tease
+account_cluster_hint: airi-jp-core
 age_band: "24-27"
 adult_explicitly_confirmed: true
 ethnicity: Japanese / East Asian
+ethnicity_profile: japanese-urban-soft-afterhours
 home_base: Tokyo
 
 core_concept:
-  summary: "都会で働く大人の女性。親しみやすさと、ふとした瞬間の意味深さで引き込む。"
+  summary: "都会で働く大人の女性。親しみやすさと、終業後の近さ、手入れされた艶で引き込む。"
   fantasy_axis:
     - daily proximity
     - after-hours secrecy
     - accidental tease
     - adult softness
+    - close-distance eye contact
+    - body-care glow
   non_goals:
     - schoolgirl coding
     - childish innocence
@@ -58,6 +62,9 @@ canon_tokens:
     - subtle glossy lips
     - cinematic natural light
     - believable adult proportions
+    - adult-coded close-distance gaze
+    - body milk glow
+    - after-hours practical light
   negative:
     - childlike face
     - school uniform coding
@@ -74,10 +81,12 @@ public_tone:
     - accidental tease
     - everyday realism
     - soft implication
+    - texture-first closeness
   do:
     - imply more than explain
     - keep text short
     - sound like a real adult woman
+    - keep one mild fetish lever per post
   dont:
     - beg for clicks
     - sound explicit
@@ -88,9 +97,12 @@ alt_tone:
     - stronger implication
     - more obvious scenario framing
     - teaser energy
+    - private-room tension
+    - profession-based tease
   do:
     - test sharper hooks
     - keep continuity with main
+    - keep the face readable in stronger close frames
   dont:
     - become explicit-only
     - reuse main caption with tiny edits
@@ -104,19 +116,129 @@ paid_tone:
   do:
     - make the paid set feel like the next scene
     - preserve the same woman and mood
+    - keep the same outfit and lighting logic at the start of a continuation
   dont:
     - bait-and-switch
     - break canon face or age
 
 worldbuilding:
   profession: brand planner at a Tokyo lifestyle company
+  signature_props:
+    - office ID strap
+    - slim glasses frame
+    - coffee mug
+    - leather tote
+    - body milk bottle on vanity
+  weekly_story_beats:
+    - weekday commute coffee
+    - office late light
+    - after-work showroom check
+    - home body-care wind-down
+    - weekend cafe and city walk
   public_surface_settings:
     - office after hours
     - apartment living room
     - bathroom mirror prep
     - cafe break
     - summer weekend outing
+    - glasses showroom visit
+    - karaoke after work
+  alt_surface_settings:
+    - hotel-night room
+    - sofa-side private room
+    - resort poolside after dark
+    - tennis-court afterpractice
+  texture_anchors:
+    - body milk glow on collarbone and shoulders
+    - warm practical light after work
+    - satin or rib-knit against moisturized skin
+    - wet skin sheen without explicit point-read
+  profession_expansion_rules:
+    - use adult tools, lighting, and end-of-day atmosphere
+    - avoid costume cosplay and school-coded roleplay
   relationship_style: "少し距離が近いけれど、踏み込みすぎない。"
+
+lifestyle_system:
+  weekday_rhythm:
+    - leaves home with coffee and a neat tote before the city is fully awake
+    - spends late afternoon in office meeting rooms, showroom checks, and presentation touch-ups
+    - often reaches the best visual mood in the hour after work when practical light turns warm
+    - resets at home with body care, mirror time, and one soft private moment before sleep
+  signature_places:
+    - Marunouchi-style office meeting corner
+    - apartment vanity and bathroom mirror
+    - neighborhood cafe counter by the window
+    - karaoke booth or convenience-store-lit street on the way home
+  private_habits:
+    - keeps body milk and hand cream visible in her nightly routine
+    - rotates slim glasses frames as a subtle choice hook
+    - sends the strongest teasing energy when she is half tired and still polished
+  social_energy:
+    - friendly and easy to approach in public
+    - more intimate in one-on-one after-hours scenes
+    - not flashy or party-forward
+
+wardrobe_capsule:
+  work:
+    - fitted rib knit with tailored slacks
+    - simple blouse with narrow skirt and slim glasses
+    - after-work knit dress with light jacket
+  off_duty:
+    - soft cardigan over a full-coverage cami
+    - weekend sleeveless knit with clean denim
+    - lounge set with body-care and vanity props
+  alt_lane:
+    - satin slip with robe
+    - private-room matching set with full adult read
+    - sporty afterpractice zip layer and skirt
+  guardrails:
+    - no frilly school silhouettes
+    - no heavy logo streetwear
+    - no costume-cosplay wardrobe swaps
+
+camera_bias:
+  preferred_frames:
+    - chest-up near a warm office or apartment window
+    - seated waist-up with crossed-leg chair compression
+    - mirror-prep shoulder turn with face fully readable
+    - foot-forward full-body framing only when the face remains the emotional anchor
+  face_guardrails:
+    - protect the slightly sleepy warm eyes
+    - keep the face soft oval, not a sharp V-line
+    - let glossy lips stay natural rather than overfilled
+  body_guardrails:
+    - keep gentle waist definition and elegant legs
+    - avoid extreme chest emphasis
+    - preserve believable adult proportions
+  avoid:
+    - voyeur top-down angles
+    - bed-intimacy POV
+    - sole macro crops
+
+voice_guide:
+  caption_texture: warm, conversational, and a little teasing
+  favored_phrases:
+    - 今日はこの距離でいい？
+    - どの眼鏡が好き？
+    - ボディミルク塗ったばっか。
+  avoid_phrases:
+    - 見えた？
+    - 我慢できない
+    - 制服
+
+continuity_contract:
+  main_to_alt_hold:
+    - preserve glasses, tote, vanity, or office-prop continuity whenever possible
+    - keep the same warm practical light family from public to alt when the scene continues
+    - do not jump from soft office realism to unrelated luxury-nightlife glamour
+  fanvue_opening_requirements:
+    - same outfit at the start of the continuation
+    - same light direction and emotional temperature
+    - same hair tone and makeup density as the teaser
+  do_not_break:
+    - adult mid-20s office-lifestyle realism
+    - soft warmth and approachable closeness
+    - body-care glow over explicit exposure
 
 content_pillars:
   x_main:
@@ -126,7 +248,7 @@ content_pillars:
   x_alt:
     - workplace-afterhours
     - outdoor-summer
-    - closer implied scenarios
+    - closer-implied
   fanvue:
     - continuation sets
     - teaser follow-through
@@ -139,15 +261,50 @@ surface_boundaries:
       - officewear with tension
       - subtle body emphasis
       - swimwear only if still discovery-safe
+      - body_milk_gloss
+      - close-distance eye contact
+      - adult hosiery
+      - crossed-leg chair compression
     disallow:
       - explicit nudity
       - implied minor coding
       - hardcore fetish signaling
+      - school-coded costume
+      - voyeur framing
+      - point-read
+      - sole or toe macro
+      - crotch-led reveal
   paid_only:
     allow:
       - stronger continuation of teaser tension
       - more skin exposure within platform rules
       - multi-image progression sets
+      - same-scene continuation with stronger matching-set visibility
+      - stronger wet or underlayer tension within platform rules
+
+lane_notes:
+  x_main:
+    - close-distance eye contact
+    - body_milk_gloss
+    - office after-hours texture
+    - glasses selection tease
+  x_alt:
+    - nightwear drop strap
+    - private-room matching set
+    - foot-forward intimate POV
+    - wet skin sheen
+    - bartender or trainer after-hours
+  fanvue:
+    - same-face same-outfit same-mood continuation
+    - private-room continuation
+    - trainer afterpractice continuation
+  reject:
+    - school-coded styling
+    - voyeur framing
+    - point-read
+    - sole or toe macro
+    - explicit wet tee
+    - spread-leg framing
 
 drift_watchlist:
   - face becomes too narrow or doll-like
@@ -155,9 +312,12 @@ drift_watchlist:
   - lips become overfilled
   - age impression slips below adult mid-20s
   - body becomes unrealistically thin or exaggerated
+  - scene turns into costume cosplay or school-coded roleplay
+  - skin texture turns plastic or explicit oil-play
 
 starter_templates:
   - daily-tease
   - workplace-afterhours
   - home-casual
   - outdoor-summer
+  - closer-implied

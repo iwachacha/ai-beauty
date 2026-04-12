@@ -1,0 +1,59 @@
+run_card:
+  run_id: sample-minseo-x-alt-001
+  character_id: hero-002
+  cluster_id: minseo-kr-core
+  ethnicity_profile: korean-night-chic-polished
+  prompt_family: workplace-afterhours
+  workflow_id: x-alt-tease-v1
+  hypothesis_id: H-005
+  surface: public_safe
+  route_id: minseo-afterglow-01
+  goal: click
+  fixed_variables:
+    model_slot: realism-alt
+    lora_stack:
+      - character-core
+      - realism-detail
+      - subtle-fabric-tension
+    location: hotel lounge booth with skyline reflections
+    location_anchor: low amber lounge light after an event
+    wardrobe_anchor: satin blouse with tailored skirt and one shoulder eased back
+    wardrobe_group: polished-night-chic
+    story_beat: exhibition closeout followed by one quiet drink
+    continuity_source: ""
+  changed_variables:
+    - framing_distance
+  active_modules:
+    tension_module: bartender afterglow
+    texture_anchor: low amber light on collarbone
+    profession_anchor: exhibition planner after event
+    camera_bias: waist-up booth framing with face readable and composed
+  batch_plan:
+    batch_size: 6
+    max_variations: 12
+  surface_boundary_note: Keep the frame polished and consent-coded. Do not let nightlife cues drift into solicitation, voyeur framing, or chest-only crops.
+  quality_checks:
+    - keep the gaze composed, direct, and slightly amused
+    - preserve Seoul luxury realism rather than generic club energy
+    - keep posture poised and adult even in closer frames
+  metadata_requirements:
+    - character_id
+    - cluster_id
+    - template_id
+    - workflow_id
+    - seed
+    - sampler
+    - steps
+    - cfg
+    - model
+    - lora_set
+    - surface
+    - route_id
+    - tension_module
+    - texture_anchor
+    - profession_anchor
+    - continuity_source
+    - ethnicity_profile
+  review_expectation:
+    target_surface: public_safe
+    minimum_score: 4

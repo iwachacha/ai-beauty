@@ -6,6 +6,8 @@ cycle:
     - do_not_change_character_core_face
     - do_not_weaken_public_safe_boundary
     - do_not_run_more_than_two_parallel_hypotheses
+    - one_character_per_account_cluster
+    - do_not_mix_ethnicity_profile_inside_one_experiment
 
 hypotheses:
   - id: H-001
@@ -45,3 +47,99 @@ hypotheses:
       - ops/caption-playbook.md
       - prompts/x-alt/workplace-afterhours.md
       - routing/route-map.csv
+
+  - id: H-003
+    status: candidate
+    surface: x_alt
+    template_family: closer-implied
+    question: "`foot_forward_pov` は standard seated pose より bookmarks per 1k views を増やすか"
+    change_unit: template_family
+    changed_variables:
+      - pose_module
+      - camera_distance
+    success_metrics:
+      - bookmarks_per_1k_views
+      - reply_quality
+    stop_if:
+      - point_read_risk_increases
+      - voyeur_framing_signals_appear
+    files_to_update_if_win:
+      - prompts/x-alt/closer-implied.md
+      - ops/review-policy.md
+
+  - id: H-004
+    status: candidate
+    surface: x_main
+    template_family: home-casual
+    question: "`wet skin sheen` と `body_milk_gloss` のどちらが public-safe のまま tactile 感を上げるか"
+    change_unit: template_family
+    changed_variables:
+      - texture_module
+      - lighting_finish
+    success_metrics:
+      - saves_per_1k_views
+      - public_safety_fit
+    stop_if:
+      - public_surface_too_strong_tags_appear
+      - realism_score_drops
+    files_to_update_if_win:
+      - prompts/x-main/home-casual.md
+      - prompts/x-alt/closer-implied.md
+      - ops/review-policy.md
+
+  - id: H-005
+    status: candidate
+    surface: x_alt
+    template_family: workplace-afterhours
+    question: "`bartender_afterglow` は `office after-hours` より alt で click を取れるか"
+    change_unit: template_family
+    changed_variables:
+      - profession_anchor
+      - lighting_anchor
+    success_metrics:
+      - link_click_rate
+      - bookmarks_per_1k_views
+    stop_if:
+      - continuity_with_main_breaks
+      - scenario_clarity_drops
+    files_to_update_if_win:
+      - prompts/x-alt/workplace-afterhours.md
+      - ops/caption-playbook.md
+
+  - id: H-006
+    status: candidate
+    surface: x_main
+    template_family: daily-tease
+    question: "`glasses catalog CTA` は mild fetish として main の saves と profile visits を増やすか"
+    change_unit: caption_pattern
+    changed_variables:
+      - cta_phrase
+      - prop_anchor
+    success_metrics:
+      - saves_per_1k_views
+      - profile_visits_per_1k_views
+    stop_if:
+      - caption_similarity_exceeds_limit
+      - scenario_clarity_drops
+    files_to_update_if_win:
+      - prompts/x-main/daily-tease.md
+      - ops/caption-playbook.md
+
+  - id: H-007
+    status: candidate
+    surface: x_alt
+    template_family: outdoor-summer
+    question: "`trainer_afterpractice` は `gym generic` より scenario clarity と bookmark を上げるか"
+    change_unit: template_family
+    changed_variables:
+      - profession_anchor
+      - prop_anchor
+    success_metrics:
+      - bookmarks_per_1k_views
+      - scenario_clarity
+    stop_if:
+      - sports_context_gets_lost
+      - duplicate_risk_increases
+    files_to_update_if_win:
+      - prompts/x-alt/outdoor-summer.md
+      - ops/review-policy.md

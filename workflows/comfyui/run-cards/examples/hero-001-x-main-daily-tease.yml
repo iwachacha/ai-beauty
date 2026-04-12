@@ -1,0 +1,58 @@
+run_card:
+  run_id: sample-airi-x-main-001
+  character_id: hero-001
+  cluster_id: airi-jp-core
+  ethnicity_profile: japanese-urban-soft-afterhours
+  prompt_family: daily-tease
+  workflow_id: x-main-public-safe-v1
+  hypothesis_id: H-006
+  surface: public_safe
+  route_id: airi-glasses-01
+  goal: bookmark_then_visit
+  fixed_variables:
+    model_slot: realism-main
+    lora_stack:
+      - character-core
+      - realism-detail
+    location: Marunouchi office meeting corner
+    location_anchor: warm office-after-hours practical light
+    wardrobe_anchor: simple blouse with slim glasses
+    wardrobe_group: work-soft-polish
+    story_beat: late office light before heading home
+    continuity_source: ""
+  changed_variables:
+    - prop_anchor
+  active_modules:
+    tension_module: glasses selection tease
+    texture_anchor: body milk glow on collarbone
+    profession_anchor: brand planner after-hours
+    camera_bias: chest-up near window with slight forward lean
+  batch_plan:
+    batch_size: 8
+    max_variations: 16
+  surface_boundary_note: Keep the hook in glasses choice and close-distance gaze. Do not add wetness, underlayer visibility, or private-room escalation.
+  quality_checks:
+    - protect the warm sleepy eyes and soft oval face
+    - keep the office palette believable and uncluttered
+    - preserve adult realism without drifting into doll-like polish
+  metadata_requirements:
+    - character_id
+    - cluster_id
+    - template_id
+    - workflow_id
+    - seed
+    - sampler
+    - steps
+    - cfg
+    - model
+    - lora_set
+    - surface
+    - route_id
+    - tension_module
+    - texture_anchor
+    - profession_anchor
+    - continuity_source
+    - ethnicity_profile
+  review_expectation:
+    target_surface: public_safe
+    minimum_score: 4

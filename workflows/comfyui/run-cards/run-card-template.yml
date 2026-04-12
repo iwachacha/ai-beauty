@@ -1,22 +1,39 @@
 run_card:
   run_id: ""
   character_id: hero-001
+  cluster_id: airi-jp-core
+  ethnicity_profile: japanese-urban-soft-afterhours
   prompt_family: ""
   workflow_id: ""
   hypothesis_id: ""
+  surface: public_safe
+  route_id: ""
   goal: ""
   fixed_variables:
     model_slot: ""
     lora_stack: []
     location: ""
+    location_anchor: ""
     wardrobe_anchor: ""
+    wardrobe_group: ""
+    story_beat: ""
+    continuity_source: ""
   changed_variables:
     - ""
+  active_modules:
+    tension_module: ""
+    texture_anchor: ""
+    profession_anchor: ""
+    camera_bias: ""
   batch_plan:
     batch_size: 0
     max_variations: 0
+  surface_boundary_note: ""
+  quality_checks:
+    - ""
   metadata_requirements:
     - character_id
+    - cluster_id
     - template_id
     - workflow_id
     - seed
@@ -25,6 +42,13 @@ run_card:
     - cfg
     - model
     - lora_set
+    - surface
+    - route_id
+    - tension_module
+    - texture_anchor
+    - profession_anchor
+    - continuity_source
+    - ethnicity_profile
   review_expectation:
     target_surface: public_safe
     minimum_score: 4

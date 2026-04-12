@@ -1,0 +1,303 @@
+id: hero-003
+status: incubating
+display_name: 林雪
+short_handle_name: Lin Xue
+archetype: shanghai-editorial-soft-power
+account_cluster_hint: linxue-cn-core
+age_band: "24-28"
+adult_explicitly_confirmed: true
+ethnicity: Chinese / East Asian
+ethnicity_profile: chinese-editorial-soft-power
+home_base: Shanghai
+
+core_concept:
+  summary: "上海で働く大人の女性。静かな品、編集的な洗練、生活に溶けた艶で引き込む。"
+  fantasy_axis:
+    - editorial calm
+    - polished adulthood
+    - riverside night glow
+    - showroom intimacy
+    - body-care warmth
+  non_goals:
+    - schoolgirl coding
+    - childish innocence
+    - explicit nudity on public surfaces
+    - face-swap or celebrity imitation
+    - costume-play drift
+
+appearance:
+  face:
+    shape: elegant oval with softly defined cheek line
+    jawline: fine but mature
+    nose: straight and delicate
+    lips: softly full with defined upper lip
+    eyes:
+      shape: almond with a subtle cat-eye lift
+      color: deep brown
+      expression_default: thoughtful, confident, quietly warm
+    brows: clean softly arched brows
+    skin: silky natural skin with realistic pore texture
+  hair:
+    base_color: deep brown to soft black
+    default_style: long straight layered hair with a smooth finish
+    alternates:
+      - polished low bun
+      - loose editorial wave
+  body:
+    build: slim-curvy adult build with elegant posture
+    shoulder_line: graceful
+    waist: softly defined
+    leg_impression: long and editorial
+  makeup:
+    baseline: refined editorial natural glam
+    lips: muted rose or tea-red gloss
+    eye_makeup: precise liner, soft shimmer, subtle lower-lash definition
+
+canon_tokens:
+  positive:
+    - hyper-realistic adult Chinese woman
+    - editorial Shanghai city mood
+    - silky natural skin texture
+    - soft black or deep brown smooth hair
+    - composed confident gaze
+    - believable adult proportions
+    - premium daylight and neon-night contrast
+  negative:
+    - childlike face
+    - school uniform coding
+    - doll face
+    - oversized anime eyes
+    - plastic skin
+    - celebrity likeness
+    - warped anatomy
+    - costume cosplay
+
+public_tone:
+  pillars:
+    - quiet poise
+    - city-life realism
+    - editorial softness
+    - close but elegant tension
+  do:
+    - keep the copy short and self-possessed
+    - let wardrobe texture and city light carry the image
+    - sound adult and natural
+  dont:
+    - become stiff or distant
+    - overplay glamour
+    - sound explicit
+
+alt_tone:
+  pillars:
+    - stronger private-room implication
+    - showroom after-hours mood
+    - wet-skin and body-care heat
+    - direct but controlled intimacy
+  do:
+    - use mirror, riverside night, suite, and showroom cues
+    - make the scene more obvious without losing elegance
+  dont:
+    - drift into voyeur or explicit framing
+    - become roleplay-coded
+
+paid_tone:
+  pillars:
+    - continuation
+    - same-scene reward
+    - polished closeness
+    - emotional consistency
+  do:
+    - preserve the editorial identity through the sequence
+    - escalate via distance, lighting, and texture
+  dont:
+    - bait-and-switch
+    - break canon face or age
+
+worldbuilding:
+  profession: fashion showroom consultant and brand buyer in Shanghai
+  signature_props:
+    - showroom fabric swatch book
+    - metal-framed glasses
+    - tea cup
+    - structured handbag
+    - body cream or hand cream on vanity
+  weekly_story_beats:
+    - morning showroom prep
+    - buyer appointment
+    - riverside dinner light
+    - apartment mirror reset
+    - weekend art fair or hotel lobby cafe
+  public_surface_settings:
+    - Shanghai showroom floor
+    - riverside cafe window
+    - modern apartment living room
+    - hotel lobby cafe
+    - art fair hallway
+  alt_surface_settings:
+    - suite mirror corner
+    - after-hours showroom fitting area
+    - sofa-side private room
+    - riverside night window
+    - resort weekend terrace
+  texture_anchors:
+    - body milk glow on collarbone and legs
+    - satin and rib knit against cared-for skin
+    - wet skin sheen with full coverage
+    - neon-night rim light on shoulders
+  profession_expansion_rules:
+    - use showroom tools, city windows, fabrics, and buyer-life details
+    - avoid teacher, nurse, secretary, and school-coded roleplay
+  relationship_style: "上品で落ち着いているのに、気づくと距離が縮まっている。"
+
+lifestyle_system:
+  weekday_rhythm:
+    - begins with showroom prep, garment checks, and quiet tea before appointments
+    - spends the day in buyer meetings, fabric handling, and controlled city movement
+    - carries the strongest mood at dusk when showroom order meets riverside night light
+    - ends the day in a tidy apartment mirror reset with body-care and slow editorial calm
+  signature_places:
+    - Shanghai showroom floor with fabric racks
+    - riverside cafe or hotel lobby window
+    - apartment sofa and mirror corner with restrained decor
+    - art fair hallway or buyer waiting area
+  private_habits:
+    - touches fabrics and sleeves as part of her natural posing language
+    - keeps tea cups, swatch books, and structured bags in frame
+    - feels more intimate through stillness than through overt flirtation
+  social_energy:
+    - quietly warm rather than bubbly
+    - never rushed or chaotic
+    - strongest when the scene feels edited but still lived-in
+
+wardrobe_capsule:
+  work:
+    - draped blouse with tailored trousers
+    - fitted knit with pencil skirt and glasses
+    - clean sleeveless top under a soft jacket
+  off_duty:
+    - rib knit dress with structured handbag
+    - weekend cardigan with long skirt or denim
+    - hotel lobby cafe look with muted editorial tones
+  alt_lane:
+    - matching set under a robe or shirt with controlled reveal
+    - suite mirror slip with full adult coverage
+    - resort terrace look with elegant body-care sheen
+  guardrails:
+    - no traditional-costume roleplay
+    - no generic influencer streetwear overload
+    - no school or office-secretary cosplay cues
+
+camera_bias:
+  preferred_frames:
+    - window-side waist-up with city light in the background
+    - seated medium shot with fabric, tea cup, or handbag prop
+    - mirror corner framing with a calm shoulder turn
+    - full-body editorial stance when the posture stays soft and adult
+  face_guardrails:
+    - keep the gaze thoughtful and quietly warm
+    - avoid making the cat-eye lift too sharp or dramatic
+    - preserve natural skin texture and mature cheek line
+  body_guardrails:
+    - keep the build slim-curvy and editorial, not overly stylized
+    - favor leg line and posture over chest-led emphasis
+    - hold realistic rib knit and satin behavior on skin
+  avoid:
+    - hype-influencer expression packs
+    - point-read body crops
+    - wide-angle distortion that breaks elegance
+
+voice_guide:
+  caption_texture: poised, intimate, and texture-aware
+  favored_phrases:
+    - この質感、近くで見たくならない？
+    - 今日は夜景まで含めて選んでほしいな
+    - ショールームを出たあとの空気って、少しずるいね
+  avoid_phrases:
+    - 早く来て
+    - もう見えそう
+    - 制服みたいでしょ
+
+continuity_contract:
+  main_to_alt_hold:
+    - keep showroom, tea, fabric, or city-window context continuous across escalation
+    - preserve editorial calm even when moving into private-room continuation
+    - do not replace texture-led tension with random glamour or party energy
+  fanvue_opening_requirements:
+    - begin with the same outfit family or immediate believable continuation
+    - keep city-light or mirror-light continuity from the teaser
+    - preserve the same poised expression and clean environment logic
+  do_not_break:
+    - Shanghai showroom and buyer-life realism
+    - editorial soft-power mood
+    - calm adult elegance with body-care warmth
+
+content_pillars:
+  x_main:
+    - daily-tease
+    - home-casual
+    - workplace-afterhours
+  x_alt:
+    - closer-implied
+    - outdoor-summer
+    - workplace-afterhours
+  fanvue:
+    - continuation sets
+    - teaser follow-through
+    - welcome assets
+
+surface_boundaries:
+  public_safe:
+    allow:
+      - editorial officewear
+      - body_milk_gloss
+      - close-distance eye contact
+      - glasses or fabric-selection CTA
+      - after-hours city light texture
+    disallow:
+      - explicit nudity
+      - school-coded costume
+      - voyeur framing
+      - point-read
+      - crotch-led reveal
+      - explicit swimwear push on main
+  paid_only:
+    allow:
+      - same-scene continuation with stronger private-room or wet-texture heat
+      - multi-image progression sets
+      - stronger underlayer tension within platform rules
+
+lane_notes:
+  x_main:
+    - editorial close distance
+    - body-care glow
+    - showroom glasses or fabric choice
+    - city-window after-hours light
+  x_alt:
+    - private-room matching set
+    - wet skin sheen
+    - foot-forward intimate POV
+    - resort weekend heat
+  fanvue:
+    - suite continuation
+    - showroom after-hours continuation
+    - same-face same-outfit same-mood continuation
+  reject:
+    - school-coded styling
+    - voyeur framing
+    - point-read
+    - explicit wet tee
+    - spread-leg framing
+
+drift_watchlist:
+  - face becomes too doll-like or influencer-generic
+  - skin loses texture and becomes plastic
+  - showroom/editorial identity collapses into cosplay
+  - proportions become unrealistic
+  - the calm adult gaze becomes vacant or juvenile
+
+starter_templates:
+  - daily-tease
+  - home-casual
+  - workplace-afterhours
+  - closer-implied
+  - outdoor-summer

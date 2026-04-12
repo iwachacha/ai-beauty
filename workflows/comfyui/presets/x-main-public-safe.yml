@@ -22,8 +22,10 @@ workflow:
   prompting:
     positive_blocks:
       - character_canon
+      - character_cluster_context
       - scene_family
       - camera_language
+      - surface_boundary
       - realism_quality
     negative_blocks:
       - anatomy_breaks
@@ -36,7 +38,8 @@ workflow:
     approved_axes:
       - shot_type
       - pose_anchor
-      - location_anchor
+      - texture_anchor
+      - prop_anchor
   quality_gates:
     minimum_review_floor: 4
     hard_block_if:
@@ -56,9 +59,20 @@ workflow:
       - lora_set
     optional_fields:
       - prompt_family
+      - cluster_id
+      - surface
+      - route_id
       - shot_type
       - outfit
       - location
+      - location_anchor
+      - wardrobe_group
+      - story_beat
+      - texture_anchor
+      - profession_anchor
+      - camera_bias
+      - ethnicity_profile
 notes:
   - Keep natural light and believable skin texture as the aesthetic anchor.
   - Use this preset when the image itself should do most of the attention work.
+  - Keep one character cluster per run and let the character canon, not the family file, decide the national identity.

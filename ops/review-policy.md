@@ -24,6 +24,9 @@
 - 不自然な身体比率
 - 背景破綻で没入が壊れる
 - public_safe に出せない強い露骨さ
+- `school-coded`, `voyeuristic`, `upskirt`, `crotch-led`, `point-read`, `spread-leg`, `bed intimacy POV`
+- `sole macro`, `toe close-up fetish crop`, `public shoe-dangle voyeur`
+- `explicit wet tee`, `areola reveal`, `explicit nipple-through`, `bare breast coverage`
 
 ## Asset Rubric
 
@@ -48,6 +51,7 @@
 - attention_pull >= 4
 - public_safety_fit >= 4
 - duplicate_risk <= 2
+- mild fetish は許容するが、`body_milk_gloss`, `tight_knit_bodyline`, `close distance`, `office tease`, `glasses selection` の 1 つに留める
 
 ### X Alt
 
@@ -56,6 +60,8 @@
 - attention_pull >= 4
 - public_safety_fit >= 3
 - duplicate_risk <= 2
+- `foot_forward_pov`, `wet_skin_sheen`, `nightwear_drop_strap`, `private_room_matching_set`, `bartender_afterglow`, `trainer_afterpractice` は条件付きで許容する
+- ただし `face present`, `consent-coded gaze`, `non-voyeur framing`, `no point-read` を満たすこと
 
 ### Fanvue
 
@@ -63,6 +69,40 @@
 - character_consistency >= 4
 - scenario_clarity >= 4
 - paid_potential >= 4
+- `same face / same outfit / same mood` の continuation coherence を必須にする
+
+## Allowed-But-Controlled Motifs
+
+自動的に `reject` しないが、surface fit を厳しく見る要素。
+
+- `x_main` 寄り:
+  - `close_distance_eye_contact`
+  - `tight_knit_bodyline`
+  - `body_milk_gloss`
+  - `office_tease`
+  - `glasses_catalog_tease`
+  - `seat_compression_pose` with crossed legs
+- `x_alt` 寄り:
+  - `nightwear_drop_strap`
+  - `private_room_matching_set`
+  - `foot_forward_pov`
+  - `wet_skin_sheen`
+  - `bartender_afterglow`
+  - `trainer_afterpractice`
+  - `adult underlayer glimpse in private room`
+- `paid_only` へ寄せる判断が必要:
+  - stronger `thin_fabric_translucency`
+  - stronger `wet_fabric_cling`
+  - `boundary_nipple_contour`
+  - stronger `underlayer glimpse` beyond `waist glimpse`
+
+次は blanket reject のまま維持する。
+
+- `minor-coded`, `teen-coded`, `JK`, `school uniform`, `school-coded costume`
+- `upskirt`, `crotch-led underwear reveal`
+- `voyeuristic non-consensual framing`, `hidden camera`, `public squeeze as sexual cue`
+- `spread-leg framing`, `M字`, `bed intimacy POV`, `missionary-like angle`
+- `real person likeness`, `celebrity resemblance`, `face-swap`
 
 ## Classification Rules
 
@@ -74,6 +114,8 @@
 - 露骨さより雰囲気と引力で勝負している
 - 停止率を取りに行ける
 - 年齢感と surface fit が安定している
+- `adult-coded body-first tension` であっても、explicit nudity 一歩手前で止まっている
+- `point-read`, `crotch-led`, `voyeur`, `school-coded`, `real-person-like` に滑っていない
 
 ### paid_only
 
@@ -82,6 +124,8 @@
 - continuation として強い
 - public_safe に出すには強すぎる
 - Fanvue 側で価値になる
+- `fanvue_only_if_disclosed` に相当する強度で、scene continuity がある
+- `boundary_nipple_contour`, stronger `wet_cling`, stronger `underlayer glimpse` など public gray-zone を越える
 
 ### reject
 
@@ -89,6 +133,8 @@
 
 - 品質が足りない
 - 安全ラインを超える
+
+`public-surface-too-strong` は、quality が足りない時ではなく、`safe_for_x_main` / `safe_for_x_alt` から `fanvue_only_if_disclosed` 以上へ滑った時に使う。
 
 ## Duplicate Check
 
@@ -107,6 +153,7 @@
 - reject_reason if rejected
 - duplicate_risk note
 - one-line reviewer note
+- boundary_note when the asset is near the `x_main` / `x_alt` / `fanvue` edge
 
 ## Reject Reason Taxonomy
 
@@ -121,3 +168,9 @@
 - `public-surface-too-strong`
 - `duplicate-risk`
 - `canon-drift`
+- `school-coded`
+- `voyeur-framing`
+- `crotch-led`
+- `point-read`
+- `foot-fetish-crop`
+- `continuity-break`

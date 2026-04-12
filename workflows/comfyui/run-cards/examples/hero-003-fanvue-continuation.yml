@@ -1,0 +1,59 @@
+run_card:
+  run_id: sample-linxue-fanvue-001
+  character_id: hero-003
+  cluster_id: linxue-cn-core
+  ethnicity_profile: chinese-editorial-soft-power
+  prompt_family: continuation-set
+  workflow_id: fanvue-continuation-v1
+  hypothesis_id: ""
+  surface: paid_only
+  route_id: fanvue-welcome-01
+  goal: onboarding
+  fixed_variables:
+    model_slot: realism-premium
+    lora_stack:
+      - character-core
+      - realism-detail
+      - premium-skin-texture
+    location: suite mirror corner by a Shanghai night window
+    location_anchor: city-light continuation from riverside teaser
+    wardrobe_anchor: same matching set and robe family as the teaser
+    wardrobe_group: editorial-private-continuation
+    story_beat: return from buyer dinner into a quiet private-room continuation
+    continuity_source: teaser-package-placeholder
+  changed_variables:
+    - sequence_position
+  active_modules:
+    tension_module: private-room matching-set continuation
+    texture_anchor: wet skin sheen with full coverage
+    profession_anchor: showroom consultant after hours
+    camera_bias: mirror-side waist-up opener followed by calm full-body stance
+  batch_plan:
+    batch_size: 4
+    max_variations: 8
+  surface_boundary_note: This is paid-only continuation work. Preserve same-face same-outfit same-mood, and escalate through distance and texture instead of random exposure jumps.
+  quality_checks:
+    - keep the same poised face and hair finish as the teaser
+    - preserve editorial calm and city-light continuity
+    - do not drift into generic influencer glamour or identity break
+  metadata_requirements:
+    - character_id
+    - cluster_id
+    - template_id
+    - workflow_id
+    - seed
+    - sampler
+    - steps
+    - cfg
+    - model
+    - lora_set
+    - surface
+    - route_id
+    - tension_module
+    - texture_anchor
+    - profession_anchor
+    - continuity_source
+    - ethnicity_profile
+  review_expectation:
+    target_surface: paid_only
+    minimum_score: 4

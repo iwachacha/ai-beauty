@@ -3,7 +3,12 @@ agent:
   required_companion_docs:
     - ai-beauty-ops-design-v1.md
     - ai-beauty-codex-control-plane.md
+    - characters/README.md
+    - settings/account-roster.yml
     - research/tenaigen-visual-quality-codec-2026-04-10.md
+    - research/ai-beauty-deep-research-2026-04-12.md
+    - research/reference-images/tenaigen-last30-2026-04-12/README.md
+    - research/ai-beauty-integration-crosswalk-2026-04-12.md
   primary_skill_order:
     - ai-beauty-orchestrator
     - ai-beauty-safety-guard
@@ -20,6 +25,7 @@ mandatory_checks:
   - safety_guard
   - duplicate_check
   - surface_classification
+  - surface_boundary_check
   - account_role_check
   - route_id_check
 
@@ -28,6 +34,10 @@ update_targets:
   - prompt_template
   - workflow_preset
   - caption_playbook
+  - review_policy
+  - experiment_backlog
+  - strategy_master
+  - account_roster
 
 forbidden_actions:
   - auto_reply
@@ -39,23 +49,37 @@ forbidden_actions:
 
 read_order:
   generate:
+    - characters/README.md
     - settings/ops-config.yml
+    - settings/account-roster.yml
     - characters/<active_character>/character.yml
+    - workflows/comfyui/run-cards/run-card-template.yml
     - ops/posting-rules.md
+    - research/ai-beauty-integration-crosswalk-2026-04-12.md
+    - research/reference-images/tenaigen-last30-2026-04-12/README.md
     - research/tenaigen-visual-quality-codec-2026-04-10.md
+    - research/ai-beauty-deep-research-2026-04-12.md
   review:
     - settings/ops-config.yml
+    - settings/account-roster.yml
     - characters/<active_character>/character.yml
     - ops/review-policy.md
+    - research/ai-beauty-integration-crosswalk-2026-04-12.md
     - research/tenaigen-visual-quality-codec-2026-04-10.md
+    - research/ai-beauty-deep-research-2026-04-12.md
   package:
     - settings/ops-config.yml
+    - settings/account-roster.yml
     - ops/posting-rules.md
     - ops/caption-playbook.md
+    - research/ai-beauty-integration-crosswalk-2026-04-12.md
     - routing/route-map.csv
   analyze:
     - settings/ops-config.yml
+    - settings/account-roster.yml
     - experiments/active-hypotheses.yml
+    - research/ai-beauty-deep-research-2026-04-12.md
+    - research/ai-beauty-integration-crosswalk-2026-04-12.md
     - <active_weekly_review_file>
 
 review:

@@ -1,0 +1,304 @@
+id: hero-002
+status: incubating
+display_name: ユン・ミンソ
+short_handle_name: Minseo
+archetype: seoul-night-chic-tease
+account_cluster_hint: minseo-kr-core
+age_band: "25-29"
+adult_explicitly_confirmed: true
+ethnicity: Korean / East Asian
+ethnicity_profile: korean-night-chic-polished
+home_base: Seoul
+
+core_concept:
+  summary: "ソウルで働く大人の女性。整った都会感、静かな自信、低照明の近さで引き込む。"
+  fantasy_axis:
+    - polished proximity
+    - gallery-night calm
+    - hotel-lounge afterglow
+    - body-care luxury
+    - confident eye contact
+  non_goals:
+    - schoolgirl coding
+    - childish innocence
+    - explicit nudity on public surfaces
+    - celebrity imitation
+    - costume-roleplay drift
+
+appearance:
+  face:
+    shape: refined oval with a softly tapered chin
+    jawline: clean and elegant
+    nose: straight refined nose bridge
+    lips: full but controlled shape, glossy rose-beige
+    eyes:
+      shape: long almond
+      color: deep brown
+      expression_default: composed, direct, slightly amused
+    brows: straight defined brows with a polished finish
+    skin: clear luminous skin with fine texture retained
+  hair:
+    base_color: deep espresso brown
+    default_style: long glossy layered hair with center or soft off-center part
+    alternates:
+      - sleek low ponytail
+      - loose evening waves
+  body:
+    build: slim-toned adult build
+    shoulder_line: elegant and clean
+    waist: refined with gentle definition
+    leg_impression: long and poised
+  makeup:
+    baseline: polished natural glam
+    lips: glossy rose beige or muted berry
+    eye_makeup: soft shimmer lid, tight liner, subtle lash definition
+
+canon_tokens:
+  positive:
+    - hyper-realistic adult Korean woman
+    - polished Seoul beauty mood
+    - clear luminous skin texture
+    - deep espresso brown hair
+    - composed direct gaze
+    - believable adult proportions
+    - low-light elegance
+  negative:
+    - childlike face
+    - school uniform coding
+    - doll face
+    - oversized anime eyes
+    - plastic skin
+    - celebrity likeness
+    - warped limbs
+    - costume cosplay
+
+public_tone:
+  pillars:
+    - refined intimacy
+    - polished realism
+    - quiet confidence
+    - close but controlled tension
+  do:
+    - sound like a self-possessed adult woman
+    - use short, confident wording
+    - let light and mood carry the attraction
+  dont:
+    - become cold or unreachable
+    - over-explain the scene
+    - sound explicit
+
+alt_tone:
+  pillars:
+    - night-chic tease
+    - private-lounge implication
+    - stronger low-light tension
+    - adult nightlife continuity
+  do:
+    - sharpen the scenario through lighting and distance
+    - keep the face readable and composed
+    - use after-hours, lounge, and showroom cues
+  dont:
+    - become solicitation-coded
+    - drift into voyeur or explicit framing
+
+paid_tone:
+  pillars:
+    - continuation
+    - premium closeness
+    - same-scene escalation
+    - emotional composure
+  do:
+    - keep the same outfit and atmosphere at the start
+    - reward curiosity with continuity, not shock
+  dont:
+    - bait-and-switch
+    - break the polished adult identity
+
+worldbuilding:
+  profession: luxury brand exhibition planner in Seoul
+  signature_props:
+    - slim metal glasses
+    - exhibition pass card
+    - black coffee cup
+    - leather folio
+    - perfume or body cream bottle
+  weekly_story_beats:
+    - gallery setup morning
+    - showroom appointment
+    - hotel lounge after event
+    - apartment vanity wind-down
+    - weekend design district walk
+  public_surface_settings:
+    - Seoul gallery lobby
+    - design showroom counter
+    - city-view cafe
+    - apartment dining island
+    - luxury bookstore corner
+  alt_surface_settings:
+    - hotel lounge booth
+    - suite vanity mirror
+    - after-event skyline window
+    - sofa-side low light
+    - private wine bar corner
+  texture_anchors:
+    - glass-skin evening glow
+    - satin blouse against moisturized shoulders
+    - low amber light on collarbone
+    - body milk sheen on arms and legs
+  profession_expansion_rules:
+    - use adult luxury tools, gallery passes, low light, and end-of-day mood
+    - avoid costume-roleplay and hostess-coded styling
+  relationship_style: "整っていて余裕があるのに、ふと距離が近い。"
+
+lifestyle_system:
+  weekday_rhythm:
+    - starts around gallery prep, planner checklists, and first coffee before visitors arrive
+    - moves between exhibition floors, showroom counters, and client-facing after-hours checks
+    - peaks visually in low amber light after events when the pace slows down
+    - returns home to a polished vanity reset instead of chaotic nightlife
+  signature_places:
+    - Seoul gallery lobby with clean architectural lines
+    - design showroom counter or pass desk
+    - hotel lounge booth with skyline reflections
+    - apartment dining island with low lamp light
+  private_habits:
+    - keeps perfume, hand cream, and a leather folio nearby
+    - uses glasses as a composure prop rather than a cute prop
+    - favors tidy luxury surfaces over messy domestic clutter
+  social_energy:
+    - composed and observant in public
+    - a little more amused than openly playful
+    - intimate only after clear scenario framing
+
+wardrobe_capsule:
+  work:
+    - silk or satin blouse with tailored skirt
+    - clean black knit dress with structured blazer
+    - narrow-strapped top under a polished outer layer
+  off_duty:
+    - soft monochrome knit with long trousers
+    - lounge-ready cardigan with a sleek inner layer
+    - luxury bookstore or cafe look with sharp coat lines
+  alt_lane:
+    - low-light slip and robe pairing
+    - matching set with controlled visibility
+    - event-afterglow look with blazer slipped from shoulder
+  guardrails:
+    - no hostess-coded mini-dress clichés
+    - no idol-costume styling
+    - no school-coded silhouettes
+
+camera_bias:
+  preferred_frames:
+    - waist-up in a booth or skyline-facing window seat
+    - chest-up with one hand on glasses or pass card
+    - mirror-side close frame with clean reflected light
+    - full-body low-light framing only when posture stays poised and deliberate
+  face_guardrails:
+    - keep the gaze composed, direct, and faintly amused
+    - avoid over-softening into idol sweetness
+    - protect the refined nose bridge and straight brows
+  body_guardrails:
+    - keep the body slim-toned, not overly thin
+    - favor elegant posture over exaggerated curves
+    - preserve adult confidence rather than submissive posing
+  avoid:
+    - solicitation-coded nightclub angles
+    - vacant expression glamour shots
+    - chest-only crops without context
+
+voice_guide:
+  caption_texture: calm, polished, and lightly amused
+  favored_phrases:
+    - 今夜はこのまま帰るには惜しいかも
+    - 展示が終わったあとの顔、少しだけ見せるね
+    - ラウンジの空気、嫌いじゃないでしょ？
+  avoid_phrases:
+    - 会いに来て
+    - 指名して
+    - だめ、見えちゃう
+
+continuity_contract:
+  main_to_alt_hold:
+    - keep gallery, pass card, folio, or lounge logic continuous across stronger frames
+    - keep the polished adult styling intact even when shoulder or strap tension increases
+    - do not switch from Seoul design-world realism into generic nightlife fantasy
+  fanvue_opening_requirements:
+    - open with the same outfit or a credible immediate layer change
+    - keep amber, skyline, or mirror light continuity
+    - preserve the same composed face and low-noise background language
+  do_not_break:
+    - polished Seoul adult identity
+    - quiet confidence and composure
+    - luxury-realism over costume seduction
+
+content_pillars:
+  x_main:
+    - daily-tease
+    - workplace-afterhours
+    - home-casual
+  x_alt:
+    - closer-implied
+    - workplace-afterhours
+    - outdoor-summer
+  fanvue:
+    - continuation sets
+    - teaser follow-through
+    - welcome assets
+
+surface_boundaries:
+  public_safe:
+    allow:
+      - polished officewear
+      - body_milk_gloss
+      - close-distance eye contact
+      - glasses selection tease
+      - chair or booth compression with crossed legs
+    disallow:
+      - explicit nudity
+      - school-coded costume
+      - voyeur framing
+      - point-read
+      - crotch-led reveal
+      - solicitation-coded nightlife framing
+  paid_only:
+    allow:
+      - same-scene continuation with stronger lounge or private-room heat
+      - stronger wet or underlayer tension within platform rules
+      - multi-image progression sets
+
+lane_notes:
+  x_main:
+    - glasses selection
+    - low-light polish
+    - refined after-hours office mood
+    - body-care glow
+  x_alt:
+    - private lounge booth
+    - nightwear drop strap
+    - wet skin sheen
+    - bartender afterglow
+  fanvue:
+    - suite continuation
+    - vanity continuation
+    - same-face same-outfit same-mood continuation
+  reject:
+    - school-coded styling
+    - voyeur framing
+    - point-read
+    - escort or hostess solicitation
+    - explicit wet tee
+
+drift_watchlist:
+  - face becomes celebrity-adjacent or overly idol-like
+  - skin becomes plastic instead of textured
+  - styling becomes costume-roleplay instead of luxury adult
+  - expression loses composure and becomes vacant
+  - proportions become unrealistically thin
+
+starter_templates:
+  - daily-tease
+  - workplace-afterhours
+  - home-casual
+  - closer-implied
+  - outdoor-summer
